@@ -1,6 +1,6 @@
 ## Figure 2. 
 
-Schematic showing mapping of constituent stitched sequences to the genome reference and chimera vs non-chimera assessment, with Captus output shown for these examples. In this case the genome reference FASTA contains haplotigs (`h1tg` and `h2tg` suffixes). 
+Schematic showing mapping of constituent stitched sequences to the genome reference and chimera vs non-chimera assessment, with Captus output shown for these examples. In this case the genome reference FASTA contains haplotigs (`h1tg` and `h2tg` prefixes). 
 
 ---
 
