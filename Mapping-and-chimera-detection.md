@@ -4,4 +4,5 @@ Schematic showing mapping of constituent stitched sequences to the genome refere
 
 ---
 
-<img width="1063" height="2835" alt="chimera_flowchart_c" src="https://github.com/user-attachments/assets/f30aef3c-1d8c-4597-a0b8-9fd933eddb27" />
+
+<img width="1063" height="2835" alt="chimera_flowchart_c" src="https://github.com/user-attachments/assets/00130761-2d89-41e2-a733-a9fe468f8945" />
